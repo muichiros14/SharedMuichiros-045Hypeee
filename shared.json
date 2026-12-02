@@ -37278,12 +37278,12 @@
     {
       "Id": "250626_Bdremastered_N_BD_S_1_8",
       "StartDateTime": "2024-01-01T00:00:00Z",
-      "EndDateTime": "2027-12-31T23:59:59Z",
+      "EndDateTime": "2023-12-31T23:59:59Z",
       "LeaderboardEndSafetyPeriod": "00:12:57",
       "BotsDisabled": true,
       "CollectRewardsEndDateTime": "2023-07-03T10:00:00Z",
       "CustomPartyAllowed": true,
-      "Description": ".gg/zenium",
+      "Description": "Play a 1v1 Duel with a random enemy",
       "DescriptionTitle": "EVENT_DESCRIPTION_TITLE_1",
       "EventGraphics": {
         "Color": "#2780F5",
@@ -39167,7 +39167,7 @@
       "EndDateTime": "2023-06-30T10:00:00Z",
       "LeaderboardEndSafetyPeriod": "00:12:57",
       "BotsDisabled": false,
-      "CollectRewardsEndDateTime": "2027-06-30T10:00:00Z",
+      "CollectRewardsEndDateTime": "2023-06-30T10:00:00Z",
       "CustomPartyAllowed": true,
       "Description": "EVENTO DE BLOCK DASH KKKKKKKKKK",
       "DescriptionTitle": "EVENTO DE BLOCK DASH KKKKKKKKKK",
@@ -39183,8 +39183,8 @@
       "EventRounds": [
         {
           "RoundNumber": 1,
-          "Players": 24,
-          "Winners": 12,
+          "Players": 2,
+          "Winners": 1,
           "LevelID": "level19_block",
           "RandomLevels": [],
           "RoundRewards": [
@@ -235975,10 +235975,10 @@
         "EndDateTime": "2027-03-08T10:00:00Z",
         "Popup": false,
         "PurchasableItem": "3_5_CragBundle_gem_offer",
-        "Version": "0.59",
+        "Version": "0.46",
         "BackgroundColor": "#00aaff",
         "Description": " ",
-        "Header": "STUMBLE DASH GIFT",
+        "Header": "STUMBLE ZENIUM GIFT",
         "IsOneTimeOffer": true,
         "TimerColorData": {
           "FillGradientColor1": "#00aaff",
